@@ -1,0 +1,64 @@
+DB
+TR    247
+SP      3
+Name: count, dtype: int64
+ Hit DB  Accession                                                                                                                 Description                     Organism  Length  Score(Bits)  Identities(%)  Positives(%)           E()
+   1 SP A0A0K8P6T7                       Poly(ethylene terephthalate) hydrolase OS=Pseudideonella sakaiensis OX=1547922 GN=ISF6_4831 PE=1 SV=1    Pseudideonella sakaiensis     290         1498          100.0         100.0  0.000000e+00
+   2 TR A0ABZ0D1V5                         Dienelactone hydrolase family protein OS=Rhizobacter gummiphilus OX=946333 GN=RXV79_27400 PE=3 SV=1      Rhizobacter gummiphilus     290         1464           97.2          99.3  0.000000e+00
+   3 TR A0ABZ0CWJ5                         Dienelactone hydrolase family protein OS=Rhizobacter gummiphilus OX=946333 GN=RXV79_04590 PE=3 SV=1      Rhizobacter gummiphilus     290         1445           95.5          98.3  0.000000e+00
+   4 TR     Q8RR62                                                    PBS(A) depolymerase OS=Acidovorax delafieldii OX=47920 GN=pbsA PE=1 SV=1       Acidovorax delafieldii     304         1168           78.6          86.8 3.600000e-159
+   5 TR A0A1W6L588         PET hydrolase/cutinase-like domain-containing protein OS=Rhizobacter gummiphilus OX=946333 GN=A4W93_05950 PE=1 SV=1      Rhizobacter gummiphilus     292         1080           79.1          87.1 5.800000e-146
+   6 TR A0ABZ0CXU2                         Dienelactone hydrolase family protein OS=Rhizobacter gummiphilus OX=946333 GN=RXV79_04570 PE=4 SV=1      Rhizobacter gummiphilus     280          985           67.1          78.0 1.100000e-131
+   7 TR A0A0G3BI90                                           Triacylglycerol lipase OS=Caldimonas brevitalea OX=413882 GN=AAW51_2473 PE=4 SV=1        Caldimonas brevitalea     298          972           65.5          78.2 1.900000e-129
+   8 TR A0A1W6L438         PET hydrolase/cutinase-like domain-containing protein OS=Rhizobacter gummiphilus OX=946333 GN=A4W93_03190 PE=1 SV=1      Rhizobacter gummiphilus     279          904           61.5          74.5 2.200000e-119
+   9 TR A0ABQ4Q7Y9 PET hydrolase/cutinase-like domain-containing protein OS=Noviherbaspirillum aridicola OX=2849687 GN=NCCP691_33550 PE=4 SV=1 Noviherbaspirillum aridicola     451          816           59.8          73.9 1.300000e-103
+  10 TR A0ACN3QFI9                                              Alpha/beta hydrolase OS=Ketobacter nezhaii OX=2603298 GN=FT643_13065 PE=4 SV=1           Ketobacter nezhaii     313          742           57.9          74.1  2.600000e-94
+count    250.000000
+mean      51.247600
+std        6.213111
+min       45.600000
+25%       49.100000
+50%       50.200000
+75%       51.200000
+max      100.000000
+Name: Identities(%), dtype: float64
+count    250.000000
+mean      67.052000
+std        4.657672
+min       62.500000
+25%       64.900000
+50%       66.050000
+75%       67.600000
+max      100.000000
+Name: Positives(%), dtype: float64
+count     250.000000
+mean      688.920000
+std       101.461378
+min       655.000000
+25%       662.250000
+50%       668.000000
+75%       678.000000
+max      1498.000000
+Name: Score(Bits), dtype: float64
+count    2.500000e+02
+mean     1.855809e-82
+std      3.282431e-82
+min      0.000000e+00
+25%      5.450000e-85
+50%      2.450000e-83
+75%      2.100000e-82
+max      1.400000e-81
+Name: E(), dtype: float64
+種の数: 207
+Organism
+Rhizobacter gummiphilus        9
+Caldimonas taiwanensis         3
+Saccharothrix longispora       3
+Ketobacter nezhaii             2
+Halopseudomonas bauzanensis    2
+Halopseudomonas salegens       2
+Actinophytocola algeriensis    2
+Actinoplanes digitatis         2
+Paractinoplanes aksuensis      2
+unclassified Marinobacter      2
+Name: count, dtype: int64

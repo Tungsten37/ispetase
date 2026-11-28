@@ -1,0 +1,10 @@
+name: ispetase
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - biopython
+  - jupyterlab
+  - matplotlib
+  - pandas
+prefix: /home/daiki/miniforge3/envs/ispetase

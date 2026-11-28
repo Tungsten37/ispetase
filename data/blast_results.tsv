@@ -1,0 +1,251 @@
+Hit	DB	Accession	Description	Organism	Length	Score(Bits)	Identities(%)	Positives(%)	E()
+1	SP	A0A0K8P6T7	Poly(ethylene terephthalate) hydrolase OS=Pseudideonella sakaiensis OX=1547922 GN=ISF6_4831 PE=1 SV=1	Pseudideonella sakaiensis	290	1498	100.0	100.0	0.0
+2	TR	A0ABZ0D1V5	Dienelactone hydrolase family protein OS=Rhizobacter gummiphilus OX=946333 GN=RXV79_27400 PE=3 SV=1	Rhizobacter gummiphilus	290	1464	97.2	99.3	0.0
+3	TR	A0ABZ0CWJ5	Dienelactone hydrolase family protein OS=Rhizobacter gummiphilus OX=946333 GN=RXV79_04590 PE=3 SV=1	Rhizobacter gummiphilus	290	1445	95.5	98.3	0.0
+4	TR	Q8RR62	PBS(A) depolymerase OS=Acidovorax delafieldii OX=47920 GN=pbsA PE=1 SV=1	Acidovorax delafieldii	304	1168	78.6	86.8	3.6e-159
+5	TR	A0A1W6L588	PET hydrolase/cutinase-like domain-containing protein OS=Rhizobacter gummiphilus OX=946333 GN=A4W93_05950 PE=1 SV=1	Rhizobacter gummiphilus	292	1080	79.1	87.1	5.8e-146
+6	TR	A0ABZ0CXU2	Dienelactone hydrolase family protein OS=Rhizobacter gummiphilus OX=946333 GN=RXV79_04570 PE=4 SV=1	Rhizobacter gummiphilus	280	985	67.1	78.0	1.1e-131
+7	TR	A0A0G3BI90	Triacylglycerol lipase OS=Caldimonas brevitalea OX=413882 GN=AAW51_2473 PE=4 SV=1	Caldimonas brevitalea	298	972	65.5	78.2	1.9e-129
+8	TR	A0A1W6L438	PET hydrolase/cutinase-like domain-containing protein OS=Rhizobacter gummiphilus OX=946333 GN=A4W93_03190 PE=1 SV=1	Rhizobacter gummiphilus	279	904	61.5	74.5	2.2e-119
+9	TR	A0ABQ4Q7Y9	PET hydrolase/cutinase-like domain-containing protein OS=Noviherbaspirillum aridicola OX=2849687 GN=NCCP691_33550 PE=4 SV=1	Noviherbaspirillum aridicola	451	816	59.8	73.9	1.3e-103
+10	TR	A0ACN3QFI9	Alpha/beta hydrolase OS=Ketobacter nezhaii OX=2603298 GN=FT643_13065 PE=4 SV=1	Ketobacter nezhaii	313	742	57.9	74.1	2.6e-94
+11	TR	A0ABP7NZJ2	Lipase OS=Allohahella marinimesophila OX=1054972 GN=GCM10022278_14630 PE=4 SV=1	Allohahella marinimesophila	310	736	56.0	72.6	1.9e-93
+12	TR	A0A078MGG8	Lipase 1 OS=Pseudomonas saudimassiliensis OX=1461581 GN=lip1 PE=1 SV=1	Pseudomonas saudimassiliensis	302	726	49.3	65.9	4.8e-92
+13	TR	A0AA82WPI3	PET hydrolase OS=Caldimonas taiwanensis OX=307483 PE=1 SV=1	Caldimonas taiwanensis	270	719	55.0	72.1	1.9e-91
+14	TR	A0AA82WPI4	PET hydrolase OS=Caldimonas taiwanensis OX=307483 PE=1 SV=1	Caldimonas taiwanensis	270	716	54.6	72.1	5.5e-91
+15	TR	A0AA82WPI5	PET hydrolase OS=Caldimonas taiwanensis OX=307483 PE=1 SV=1	Caldimonas taiwanensis	270	714	54.6	71.8	1.1e-90
+16	TR	A0A1I6HGD3	Cutinase OS=Marinobacter daqiaonensis OX=650891 GN=SAMN05216203_1223 PE=4 SV=1	Marinobacter daqiaonensis	311	717	54.8	71.0	1.5e-90
+17	TR	E9KJL1	Cutinase A OS=Ectopseudomonas oleovorans OX=301 GN=cutA PE=4 SV=1	Ectopseudomonas oleovorans	302	713	52.1	68.2	4.5e-90
+18	TR	A0ABQ2CMG6	Lipase OS=Halopseudomonas pertucinogena OX=86175 GN=GCM10009083_10120 PE=4 SV=1	Halopseudomonas pertucinogena	304	711	47.8	67.1	9.5e-90
+19	TR	R4YKL9	Lipase OS=Oleispira antarctica RB-8 OX=698738 GN=lipA PE=4 SV=1	Oleispira antarctica RB-8	310	705	54.8	70.7	9.4e-89
+20	TR	A0A1H1RJ19	Cutinase OS=Halopseudomonas litoralis OX=797277 GN=SAMN05216198_1766 PE=4 SV=1	Halopseudomonas litoralis	302	704	48.8	65.3	1e-88
+21	TR	A0A2K9LJV9	PET hydrolase/cutinase-like domain-containing protein OS=Ketobacter alkanivorans OX=1917421 GN=Kalk_08830 PE=4 SV=1	Ketobacter alkanivorans	314	705	55.6	69.9	1.1e-88
+22	TR	A0A031MKR8	Cutinase OS=Halopseudomonas bauzanensis OX=653930 GN=SAMN05216589_1412 PE=1 SV=1	Halopseudomonas bauzanensis	302	703	48.5	66.0	1.5e-88
+23	TR	A0A1I4IU39	Predicted dienelactone hydrolase OS=Halopseudomonas bauzanensis OX=653930 GN=SAMN04487855_0215 PE=4 SV=1	Halopseudomonas bauzanensis	302	703	48.5	66.0	1.5e-88
+24	TR	A0A7X0EU44	Triacylglycerol lipase OS=Pseudomonas fluvialis OX=1793966 GN=HNP49_001932 PE=4 SV=1	Pseudomonas fluvialis	298	701	49.3	67.7	2.6e-88
+25	TR	A0A3M2HIV0	Alpha/beta hydrolase OS=Stutzerimonas zhaodongensis OX=1176257 GN=EA797_08800 PE=4 SV=1	Stutzerimonas zhaodongensis	299	701	50.2	67.6	2.6e-88
+26	TR	A0ACN3QFH9	Alpha/beta hydrolase OS=Ketobacter nezhaii OX=2603298 GN=FT643_13070 PE=4 SV=1	Ketobacter nezhaii	310	700	54.4	72.2	5.3e-88
+27	TR	A0ABU5BVS9	Dienelactone hydrolase family protein OS=Halopseudomonas formosensis OX=1002526 GN=RED13_000930 PE=4 SV=1	Halopseudomonas formosensis	304	697	48.8	65.7	1.3e-87
+28	TR	A0ACS7TCG3	Dienelactone hydrolase family protein OS=Dolomitihabitans soli OX=2916433 GN=MBA17_04685 PE=4 SV=1	Dolomitihabitans soli	275	694	51.5	67.9	1.4e-87
+29	TR	A0A1H2H9F1	Cutinase OS=Halopseudomonas salegens OX=1434072 GN=SAMN05216210_2872 PE=4 SV=1	Halopseudomonas salegens	315	697	52.2	70.4	1.8e-87
+30	TR	A0A7W7QAM0	Alpha-beta hydrolase superfamily lysophospholipase OS=Actinophytocola algeriensis OX=1768010 GN=FHR82_006012 PE=3 SV=1	Actinophytocola algeriensis	285	693	51.8	68.1	2.7e-87
+31	TR	A0ABV8T0C3	Alpha/beta hydrolase family protein OS=Steroidobacter flavus OX=1842136 GN=ACFPN2_27290 PE=4 SV=1	Steroidobacter flavus	289	693	52.2	70.1	3.1e-87
+32	TR	A0A1H6UM18	Alpha/beta hydrolase family protein OS=Micromonospora phaseoli OX=1144548 GN=SAMN05443287_102286 PE=3 SV=1	Micromonospora phaseoli	295	693	53.5	67.6	3.8e-87
+33	TR	A0A7W7HXZ7	Putative dienelactone hydrolase OS=Actinoplanes digitatis OX=1868 GN=BJ971_003425 PE=3 SV=1	Actinoplanes digitatis	286	690	51.8	65.2	8e-87
+34	TR	A0A1H1PFY8	Cutinase OS=Halopseudomonas xinjiangensis OX=487184 GN=SAMN05216421_0898 PE=4 SV=1	Halopseudomonas xinjiangensis	303	691	49.0	65.2	9.8e-87
+35	TR	A0ABT1DYC9	Alpha/beta hydrolase OS=Paractinoplanes aksuensis OX=2939490 GN=M1L60_34980 PE=4 SV=1	Paractinoplanes aksuensis	290	689	51.1	68.3	1.3e-86
+36	TR	A0A9X9ZA43	Plastic degrading hydrolase Ple629 OS=unclassified Marinobacter OX=83889 PE=1 SV=1	unclassified Marinobacter	291	689	53.2	69.2	1.3e-86
+37	TR	C6WFI2	Triacylglycerol lipase OS=Actinosynnema mirum (strain ATCC 29888 / DSM 43827 / JCM 3225 / NBRC 14064 / NCIMB 13271 / NRRL B-12336 / IMRU 3971 / 101) OX=446462 GN=Amir_1969 PE=3 SV=1	Actinosynnema mirum (strain ATCC 29888 / DSM 43827 / JCM 3225 / NBRC 14064 / NCIMB 13271 / NRRL B-12336 / IMRU 3971 / 101)	285	687	50.5	65.4	2.2e-86
+38	TR	A0ABQ3B5M7	Lipase OS=Marinobacter zhanjiangensis OX=578215 GN=GCM10007071_22720 PE=4 SV=1	Marinobacter zhanjiangensis	311	688	51.4	70.3	3.6e-86
+39	TR	A0ABS5YJ28	Alpha/beta hydrolase OS=Paractinoplanes bogorensis OX=1610840 GN=KOI35_08180 PE=3 SV=1	Paractinoplanes bogorensis	285	685	49.3	66.1	4.4e-86
+40	TR	A0A1I0CBD2	Cutinase OS=Marinobacter segnicrescens OX=430453 GN=SAMN04487962_10564 PE=4 SV=1	Marinobacter segnicrescens	308	687	51.4	70.3	4.6e-86
+41	TR	A0A919JK44	Lipase OS=Actinoplanes nipponensis OX=135950 GN=Ani05nite_41410 PE=3 SV=1	Actinoplanes nipponensis	287	685	49.1	64.4	4.7e-86
+42	TR	A0ABS2AAX9	Alpha/beta hydrolase OS=Paractinoplanes ovalisporus OX=2810368 GN=JIG36_15615 PE=3 SV=1	Paractinoplanes ovalisporus	286	684	49.1	67.2	6.5e-86
+43	TR	A0A9Q9IE54	Dienelactone hydrolase family protein OS=Dactylosporangium aurantiacum OX=35754 GN=Daura_39460 PE=3 SV=1	Dactylosporangium aurantiacum	288	684	51.1	64.7	6.9e-86
+44	TR	A0ABX2F637	Dienelactone hydrolase OS=Kibdelosporangium persicum OX=2698649 GN=GC106_36650 PE=3 SV=1	Kibdelosporangium persicum	294	684	50.3	64.6	8.4e-86
+45	TR	A0ABW1PIB9	Alpha/beta hydrolase OS=Saccharothrix lopnurensis OX=1670621 GN=ACFP3R_36620 PE=3 SV=1	Saccharothrix lopnurensis	288	683	49.5	63.5	9.8e-86
+46	TR	A0A1C6TWB9	Cutinase OS=Micromonospora chersina OX=47854 GN=GA0070603_0054 PE=3 SV=1	Micromonospora chersina	299	684	51.9	66.7	9.9e-86
+47	TR	A0ABV8QF49	Alpha/beta hydrolase family protein OS=Marinobacter lacisalsi OX=475979 GN=ACFOZ5_03945 PE=4 SV=1	Marinobacter lacisalsi	316	685	51.7	68.4	1.2e-85
+48	TR	A0ABU9M430	PET hydrolase/cutinase-like domain-containing protein OS=Stutzerimonas chloritidismutans OX=203192 GN=AAGW23_03830 PE=4 SV=1	Stutzerimonas chloritidismutans	298	683	50.0	66.9	1.4e-85
+49	TR	A0ABV9RZZ7	Alpha/beta hydrolase OS=Actinophytocola glycyrrhizae OX=2044873 GN=ACFPCV_04860 PE=3 SV=1	Actinophytocola glycyrrhizae	289	682	52.4	68.0	1.4e-85
+50	TR	A0ABV8J4A0	Dienelactone hydrolase family protein OS=Actinoplanes subglobosus OX=1547892 GN=ACFO0C_31305 PE=3 SV=1	Actinoplanes subglobosus	291	682	49.1	64.9	1.5e-85
+51	TR	A0ABV9S3W4	Alpha/beta hydrolase family protein OS=Actinophytocola glycyrrhizae OX=2044873 GN=ACFPCV_17345 PE=3 SV=1	Actinophytocola glycyrrhizae	285	681	49.6	67.3	1.8e-85
+52	TR	A0ABW6WRR5	Alpha/beta hydrolase family protein OS=Paractinoplanes globisporus OX=113565 GN=ACFY35_41680 PE=3 SV=1	Paractinoplanes globisporus	287	681	49.7	66.8	1.9e-85
+53	TR	A0A1C4ULM8	Cutinase OS=Micromonospora chaiyaphumensis OX=307119 GN=GA0070214_101820 PE=3 SV=1	Micromonospora chaiyaphumensis	299	682	51.9	65.6	2e-85
+54	TR	A0ABN2AUR1	Lipase OS=Dactylosporangium maewongense OX=634393 GN=GCM10009827_050430 PE=3 SV=1	Dactylosporangium maewongense	289	681	50.7	65.1	2e-85
+55	TR	A0ABW3ZZJ6	Dienelactone hydrolase family protein OS=Actinoplanes sichuanensis OX=512349 GN=ACFQ5G_00815 PE=3 SV=1	Actinoplanes sichuanensis	291	681	49.1	64.9	2.2e-85
+56	TR	A0A3N9Y0M2	Dienelactone hydrolase OS=Micromonospora ureilytica OX=709868 GN=IW248_001527 PE=3 SV=1	Micromonospora ureilytica	299	681	50.5	68.6	2.8e-85
+57	TR	A0A1C4ZBK4	Cutinase OS=Micromonospora echinospora OX=1877 GN=GA0070618_5034 PE=3 SV=1	Micromonospora echinospora	299	681	51.4	66.3	2.8e-85
+58	TR	A0A1I4Q7B4	Triacylglycerol lipase OS=Halopseudomonas yangmingensis OX=1720063 GN=SAMN05216217_1041 PE=4 SV=1	Halopseudomonas yangmingensis	303	681	51.7	65.7	3.2e-85
+59	TR	A0A290Z3J7	Alpha/beta hydrolase OS=Actinosynnema pretiosum OX=42197 GN=CNX65_09835 PE=3 SV=1	Actinosynnema pretiosum	285	679	49.8	65.1	3.6e-85
+60	TR	A0A931G106	Dienelactone hydrolase family protein OS=Actinoplanes aureus OX=2792083 GN=I4J89_24590 PE=3 SV=1	Actinoplanes aureus	287	679	50.2	65.0	3.8e-85
+61	TR	A0AAJ2ZBW5	Alpha/beta hydrolase OS=Micromonospora terminaliae OX=1914461 GN=GCE86_14080 PE=3 SV=1	Micromonospora terminaliae	312	681	51.9	66.0	4.3e-85
+62	TR	A0A7W7CX13	Putative dienelactone hydrolase OS=Paractinoplanes abujensis OX=882441 GN=BKA14_006341 PE=3 SV=1	Paractinoplanes abujensis	284	678	50.4	67.5	4.9e-85
+63	TR	A0ABU0XAV3	Alpha/beta hydrolase OS=Saccharothrix longispora OX=33920 GN=CKY47_36185 PE=3 SV=1	Saccharothrix longispora	287	678	52.0	67.0	5.4e-85
+64	TR	A0ABT4B3T1	Dienelactone hydrolase family protein OS=Paractinoplanes pyxinae OX=2997416 GN=OWR29_24400 PE=4 SV=1	Paractinoplanes pyxinae	277	677	52.4	69.7	5.6e-85
+65	TR	A0ABY4P713	Dienelactone hydrolase family protein OS=Amycolatopsis thermalba OX=944492 GN=L1857_24330 PE=3 SV=1	Amycolatopsis thermalba	279	677	50.7	65.8	5.9e-85
+66	TR	A0A316F7B8	Cutinase OS=Actinoplanes xinjiangensis OX=512350 GN=BC793_11750 PE=3 SV=1	Actinoplanes xinjiangensis	290	678	49.1	64.4	6e-85
+67	TR	A0A7Z1AVI1	Alpha/beta hydrolase OS=Actinophytocola xinjiangensis OX=485602 GN=BLA60_36540 PE=3 SV=1	Actinophytocola xinjiangensis	291	678	50.0	68.4	6.2e-85
+68	TR	A0ABU1PRK1	Dienelactone hydrolase OS=Saccharothrix longispora OX=33920 GN=J2S66_001460 PE=3 SV=1	Saccharothrix longispora	287	677	52.0	67.0	7.7e-85
+69	TR	A0A9W6KLF1	Lipase OS=Dactylosporangium vinaceum OX=53362 GN=GCM10017581_041480 PE=3 SV=1	Dactylosporangium vinaceum	289	677	50.5	63.6	8.2e-85
+70	TR	A0ABV5MA23	Dienelactone hydrolase family protein OS=Dactylosporangium vinaceum OX=53362 GN=ACFFTR_21610 PE=3 SV=1	Dactylosporangium vinaceum	289	677	50.3	63.9	8.2e-85
+71	TR	A0A3E0WVY1	PET hydrolase/cutinase-like domain-containing protein OS=Alkalilimnicola ehrlichii OX=351052 GN=CAL65_11960 PE=1 SV=1	Alkalilimnicola ehrlichii	305	678	54.8	68.7	9.7e-85
+72	TR	A0A7C9NKH2	Poly(ethylene terephthalate) hydrolase OS=Herbidospora solisilvae OX=2696284 GN=GT755_24590 PE=3 SV=1	Herbidospora solisilvae	284	676	52.4	69.9	9.9e-85
+73	TR	A0ABS1W445	Alpha/beta hydrolase OS=Paractinoplanes lichenicola OX=2802976 GN=JKJ07_45140 PE=3 SV=1	Paractinoplanes lichenicola	284	676	50.5	68.3	9.9e-85
+74	TR	A0ABS7B2A0	Dienelactone hydrolase family protein OS=Actinoplanes hulinensis OX=1144547 GN=KZ829_11750 PE=3 SV=1	Actinoplanes hulinensis	293	676	50.5	65.8	1.3e-84
+75	TR	A0ABS5YMA4	Alpha/beta hydrolase OS=Paractinoplanes bogorensis OX=1610840 GN=KOI35_13940 PE=3 SV=1	Paractinoplanes bogorensis	277	674	50.9	69.3	1.6e-84
+76	TR	A0ABX9D9H5	Triacylglycerol lipase OS=Micromonospora noduli OX=709876 GN=MED15_00343 PE=3 SV=1	Micromonospora noduli	299	676	50.5	67.6	1.6e-84
+77	TR	A0A7Y9WXX6	Putative dienelactone hydrolase OS=Micromonospora jinlongensis OX=1287877 GN=HNR22_001308 PE=3 SV=1	Micromonospora jinlongensis	299	676	50.2	67.6	1.6e-84
+78	TR	A0ABT6WBN4	Dienelactone hydrolase family protein OS=Actinoplanes sandaracinus OX=3045177 GN=QLQ12_00695 PE=3 SV=1	Actinoplanes sandaracinus	290	675	48.7	64.5	1.7e-84
+79	TR	A0A7W5AFV8	Putative dienelactone hydrolase OS=Actinoplanes campanulatus OX=113559 GN=FHR83_002963 PE=3 SV=1	Actinoplanes campanulatus	293	675	51.2	66.2	1.9e-84
+80	TR	A0A1C5GKI1	Cutinase OS=Micromonospora humi OX=745366 GN=GA0070213_101208 PE=3 SV=1	Micromonospora humi	298	675	51.2	66.3	2.2e-84
+81	TR	A0AAQ1JQM2	Dienelactone hydrolase OS=Halopseudomonas aestusnigri OX=857252 GN=SAMN05216586_10796 PE=4 SV=1	Halopseudomonas aestusnigri	304	675	48.2	64.9	2.7e-84
+82	TR	A0A1I1ZN05	Alpha/beta hydrolase family protein OS=Actinoplanes philippinensis OX=35752 GN=SAMN05421541_101203 PE=3 SV=1	Actinoplanes philippinensis	294	674	48.8	65.6	2.7e-84
+83	TR	A0ABV8QEK8	Alpha/beta hydrolase family protein OS=Marinobacter lacisalsi OX=475979 GN=ACFOZ5_03950 PE=4 SV=1	Marinobacter lacisalsi	308	675	52.6	71.1	3e-84
+84	TR	A0A1W6LF85	PET hydrolase/cutinase-like domain-containing protein OS=Rhizobacter gummiphilus OX=946333 GN=A4W93_25140 PE=4 SV=1	Rhizobacter gummiphilus	291	673	53.2	67.4	3.5e-84
+85	TR	A0ABT3VHZ1	Dienelactone hydrolase family protein OS=Streptomyces ortus OX=2867268 GN=K3769_35205 PE=3 SV=1	Streptomyces ortus	305	674	49.1	64.2	3.9e-84
+86	TR	A0ABS1WUN4	PET hydrolase/cutinase-like domain-containing protein OS=Steroidobacter gossypii OX=2805490 GN=JM946_08020 PE=4 SV=1	Steroidobacter gossypii	286	672	52.2	68.7	4.2e-84
+87	TR	A0ABZ1PK43	Alpha/beta hydrolase OS=Micromonospora zamorensis OX=709883 GN=OG375_07535 PE=3 SV=1	Micromonospora zamorensis	299	673	50.2	67.2	4.6e-84
+88	TR	A0ABP7JBT4	Lipase OS=Amycolatopsis tucumanensis OX=401106 GN=GCM10022380_67190 PE=3 SV=1	Amycolatopsis tucumanensis	289	672	50.2	65.6	4.7e-84
+89	TR	A0A514JZP5	Alpha/beta hydrolase OS=Streptomyces calvus OX=67282 GN=CD934_32405 PE=3 SV=1	Streptomyces calvus	300	673	50.0	64.9	4.7e-84
+90	TR	A0ABP6Q5U8	Lipase OS=Streptomyces virens OX=285572 GN=GCM10010451_63920 PE=3 SV=1	Streptomyces virens	300	673	50.0	64.9	4.7e-84
+91	TR	A0A285JDK9	PET hydrolase/cutinase-like domain-containing protein OS=Paractinoplanes atraurantiacus OX=1036182 GN=SAMN05421748_11976 PE=3 SV=1	Paractinoplanes atraurantiacus	282	671	48.6	64.9	5.3e-84
+92	TR	A0ABU0E9C4	Dienelactone hydrolase OS=Cellulomonas humilata OX=144055 GN=J2X26_000159 PE=3 SV=1	Cellulomonas humilata	294	672	48.0	64.5	5.5e-84
+93	TR	A0A1I1AGZ0	Platelet-activating factor acetylhydrolase, isoform II OS=Amycolatopsis marina OX=490629 GN=SAMN05216266_109150 PE=3 SV=1	Amycolatopsis marina	306	673	47.6	65.5	5.7e-84
+94	TR	A0A0A6USQ8	Lipase OS=Actinoplanes utahensis OX=1869 GN=MB27_07940 PE=3 SV=1	Actinoplanes utahensis	306	673	49.8	66.5	5.7e-84
+95	TR	U5W5F9	Putative lipase OS=Actinoplanes friuliensis DSM 7358 OX=1246995 GN=AFR_24770 PE=3 SV=1	Actinoplanes friuliensis DSM 7358	298	672	49.0	66.1	6.3e-84
+96	TR	A0ABT0XQJ5	Alpha/beta hydrolase OS=Paractinoplanes hotanensis OX=2906497 GN=LXN57_00020 PE=3 SV=1	Paractinoplanes hotanensis	277	670	52.6	69.5	6.4e-84
+97	TR	A0A4R7W3H8	Cutinase OS=Actinophytocola oryzae OX=502181 GN=CLV71_102556 PE=3 SV=1	Actinophytocola oryzae	288	671	50.9	67.9	6.4e-84
+98	TR	A0A3N9WW34	Alpha/beta hydrolase OS=Micromonospora arida OX=2203715 GN=DLJ58_26585 PE=3 SV=1	Micromonospora arida	299	672	50.2	67.2	6.5e-84
+99	TR	A0ABS9MV45	Alpha/beta hydrolase OS=Micromonospora trifolii OX=2911208 GN=NIE79_001702 PE=3 SV=1	Micromonospora trifolii	299	672	49.8	67.6	6.5e-84
+100	TR	A0AAE3ZZ22	Dienelactone hydrolase OS=Catenuloplanes niger OX=587534 GN=J2S44_007706 PE=3 SV=1	Catenuloplanes niger	290	671	49.3	65.0	6.8e-84
+101	TR	A0A316FWY5	Putative dienelactone hydrolase OS=Actinoplanes xinjiangensis OX=512350 GN=BC793_101175 PE=3 SV=1	Actinoplanes xinjiangensis	291	671	51.7	69.5	7.1e-84
+102	TR	A0A838AB28	Alpha/beta hydrolase OS=Haloechinothrix aidingensis OX=2752311 GN=H0B56_12915 PE=3 SV=1	Haloechinothrix aidingensis	291	671	49.5	65.4	7.1e-84
+103	TR	A0ABQ3XMJ2	Lipase OS=Actinoplanes couchii OX=403638 GN=Aco03nite_081290 PE=3 SV=1	Actinoplanes couchii	293	671	50.5	65.1	7.5e-84
+104	TR	I0H6N3	Putative lipase OS=Actinoplanes missouriensis (strain ATCC 14538 / DSM 43046 / CBS 188.64 / JCM 3121 / NBRC 102363 / NCIMB 12654 / NRRL B-3342 / UNCC 431) OX=512565 GN=AMIS_34500 PE=3 SV=1	Actinoplanes missouriensis (strain ATCC 14538 / DSM 43046 / CBS 188.64 / JCM 3121 / NBRC 102363 / NCIMB 12654 / NRRL B-3342 / UNCC 431)	283	670	47.0	64.5	7.7e-84
+105	TR	A0ABT0LFN9	Dienelactone hydrolase family protein OS=Shewanella surugensis OX=212020 GN=L2764_18995 PE=4 SV=1	Shewanella surugensis	309	672	51.4	68.0	8.9e-84
+106	TR	A0A1C4WBP4	Triacylglycerol lipase OS=Micromonospora saelicesensis OX=285676 GN=GAR05_01851 PE=3 SV=1	Micromonospora saelicesensis	299	671	50.2	67.2	9.1e-84
+107	TR	A0A561W1C3	Cutinase OS=Micromonospora taraxaci OX=1316803 GN=FHU34_112994 PE=3 SV=1	Micromonospora taraxaci	299	671	50.2	66.6	9.1e-84
+108	TR	A0ABY8WUA8	Alpha/beta hydrolase OS=Actinoplanes oblitus OX=3040509 GN=ACTOB_002770 PE=3 SV=1	Actinoplanes oblitus	280	669	51.1	69.6	1e-83
+109	TR	A0ABU4T5G1	Alpha/beta hydrolase OS=Lentzea miocenica OX=3095431 GN=SK803_24315 PE=3 SV=1	Lentzea miocenica	282	669	51.8	66.2	1.1e-83
+110	TR	A0A7W7M8J3	Putative dienelactone hydrolase OS=Actinoplanes octamycinicus OX=135948 GN=BJY16_004403 PE=3 SV=1	Actinoplanes octamycinicus	288	669	52.2	69.6	1.3e-83
+111	TR	A0ABN3U267	Poly(ethylene terephthalate) hydrolase OS=Actinocorallia aurantiaca OX=46204 GN=GCM10010439_16720 PE=3 SV=1	Actinocorallia aurantiaca	289	669	50.0	65.3	1.3e-83
+112	TR	A0A7C9RV76	Alpha/beta hydrolase OS=Lentzea alba OX=2714351 GN=G7043_32575 PE=3 SV=1	Lentzea alba	311	671	53.9	65.9	1.3e-83
+113	TR	A0A495XF29	Dienelactone hydrolase OS=Saccharothrix variisporea OX=543527 GN=DFJ66_5934 PE=3 SV=1	Saccharothrix variisporea	290	669	49.5	65.1	1.4e-83
+114	TR	A0A3A9YUB8	Alpha/beta hydrolase OS=Micromonospora endolithica OX=230091 GN=D7223_28355 PE=3 SV=1	Micromonospora endolithica	298	669	50.3	65.4	1.8e-83
+115	TR	A0A918GGJ7	Lipase OS=Actinokineospora fastidiosa OX=1816 GN=GCM10010171_30340 PE=1 SV=1	Actinokineospora fastidiosa	288	668	49.8	65.3	1.8e-83
+116	TR	A0ABS0K9C1	Dienelactone hydrolase OS=Micromonospora vinacea OX=709878 GN=IW249_005594 PE=3 SV=1	Micromonospora vinacea	299	669	50.2	66.9	1.8e-83
+117	TR	A0ABT4B498	Alpha/beta hydrolase OS=Paractinoplanes pyxinae OX=2997416 GN=OWR29_25245 PE=3 SV=1	Paractinoplanes pyxinae	289	668	49.8	66.2	1.9e-83
+118	TR	A0A7W7Q980	Alpha-beta hydrolase superfamily lysophospholipase OS=Actinophytocola algeriensis OX=1768010 GN=FHR82_005456 PE=3 SV=1	Actinophytocola algeriensis	289	668	50.4	64.5	1.9e-83
+119	TR	A0A1N6VAB5	Cutinase OS=Micromonospora avicenniae OX=1198245 GN=SAMN05444858_10440 PE=3 SV=1	Micromonospora avicenniae	300	669	50.7	64.2	1.9e-83
+120	TR	A0ABW6Q0T6	Alpha/beta hydrolase OS=Streptomyces marokkonensis OX=324855 GN=ACFVZC_04535 PE=3 SV=1	Streptomyces marokkonensis	300	669	50.0	64.2	1.9e-83
+121	TR	A0A919K1C0	Lipase OS=Paractinoplanes rishiriensis OX=1050105 GN=Ari01nite_47050 PE=4 SV=1	Paractinoplanes rishiriensis	290	668	48.4	65.9	1.9e-83
+122	TR	A0A1H2APN7	Alpha/beta hydrolase family protein OS=Actinoplanes derwentensis OX=113562 GN=SAMN04489716_4006 PE=3 SV=1	Actinoplanes derwentensis	293	668	48.8	65.1	2.1e-83
+123	TR	A0ACT3HJX6	Dienelactone hydrolase family protein OS=Lentzea xerophila OX=3435883 GN=ACRSBM_14515 PE=4 SV=1	Lentzea xerophila	283	667	49.3	66.0	2.2e-83
+124	TR	A0A9X3AFQ6	Alpha/beta hydrolase OS=Umezawaea endophytica OX=1654476 GN=NZH93_17305 PE=3 SV=1	Umezawaea endophytica	285	667	50.5	66.3	2.3e-83
+125	TR	A0ABT7YI15	Alpha/beta hydrolase OS=Glycomyces tritici OX=2665176 GN=QWI33_00985 PE=3 SV=1	Glycomyces tritici	296	668	49.3	64.5	2.4e-83
+126	TR	A0ABQ4CES9	Lipase OS=Asanoa iriomotensis OX=234613 GN=Air01nite_73680 PE=3 SV=1	Asanoa iriomotensis	287	667	50.0	66.5	2.5e-83
+127	TR	A0A1R4B7V4	Lipase 1 OS=Vibrio palustris OX=1918946 GN=lip1 PE=4 SV=1	Vibrio palustris	299	668	49.1	66.3	2.6e-83
+128	TR	A0A1C5IAM7	Cutinase OS=Micromonospora halophytica OX=47864 GN=GA0070560_109137 PE=3 SV=1	Micromonospora halophytica	299	668	51.2	64.6	2.6e-83
+129	TR	A0A4Q7UFL3	Alpha/beta hydrolase family protein OS=Micromonospora violae OX=1278207 GN=EV382_2157 PE=3 SV=1	Micromonospora violae	299	668	49.5	67.6	2.6e-83
+130	TR	A0A395JIT5	Cutinase OS=Arenicella xantha OX=644221 GN=DFR28_10294 PE=4 SV=1	Arenicella xantha	311	669	52.5	69.1	2.7e-83
+131	TR	A0A2Z4IT99	Alpha/beta hydrolase OS=Streptomyces cadmiisoli OX=2184053 GN=DN051_05700 PE=3 SV=1	Streptomyces cadmiisoli	313	669	50.7	64.3	2.9e-83
+132	TR	A0A7Y9EM44	Poly(ethylene terephthalate) hydrolase OS=Actinomadura luteofluorescens OX=46163 GN=BJY14_005653 PE=3 SV=1	Actinomadura luteofluorescens	293	667	47.9	65.9	3e-83
+133	TR	A0A327Z9R6	Cutinase OS=Actinoplanes lutulentus OX=1287878 GN=B0I29_109160 PE=3 SV=1	Actinoplanes lutulentus	283	666	47.7	64.5	3.1e-83
+134	TR	U5VZD1	Triacylglycerol lipase OS=Actinoplanes friuliensis DSM 7358 OX=1246995 GN=AFR_19835 PE=3 SV=1	Actinoplanes friuliensis DSM 7358	287	666	48.4	64.7	3.5e-83
+135	TR	A0A919SUU6	Lipase OS=Actinoplanes auranticolor OX=47988 GN=Aau02nite_75990 PE=3 SV=1	Actinoplanes auranticolor	287	666	47.4	64.0	3.5e-83
+136	TR	A0A1C5GKF5	Cutinase OS=Micromonospora coxensis OX=356852 GN=GA0070614_0023 PE=3 SV=1	Micromonospora coxensis	299	667	51.9	64.7	3.7e-83
+137	TR	A0ACS8ZHR9	Alpha/beta hydrolase family protein OS=Micromonospora citrea OX=47855 GN=ACPFP2_22860 PE=4 SV=1	Micromonospora citrea	279	665	51.8	65.4	3.9e-83
+138	TR	A0AAE4AXD3	Dienelactone hydrolase OS=Catenuloplanes indicus OX=137267 GN=J2S42_000632 PE=3 SV=1	Catenuloplanes indicus	290	666	48.6	64.0	3.9e-83
+139	TR	A0A2T0K106	Cutinase OS=Actinoplanes italicus OX=113567 GN=CLV67_12087 PE=3 SV=1	Actinoplanes italicus	290	666	47.4	63.7	3.9e-83
+140	TR	A0ABT1DX34	Alpha/beta hydrolase OS=Paractinoplanes aksuensis OX=2939490 GN=M1L60_32665 PE=3 SV=1	Paractinoplanes aksuensis	291	666	48.6	65.4	4e-83
+141	TR	A0ABT6WJP0	Alpha/beta hydrolase OS=Actinoplanes sandaracinus OX=3045177 GN=QLQ12_15190 PE=3 SV=1	Actinoplanes sandaracinus	292	666	49.7	67.0	4.2e-83
+142	TR	A0A9X9ZA41	Hydrolase OS=unclassified Marinobacter OX=83889 PE=1 SV=1	unclassified Marinobacter	293	666	50.6	69.5	4.3e-83
+143	TR	A0A2S6IDK3	Dienelactone hydrolase family protein OS=Kineococcus xinjiangensis OX=512762 GN=CLV92_11550 PE=3 SV=1	Kineococcus xinjiangensis	293	666	50.4	64.7	4.3e-83
+144	TR	A0A4U3MI12	Poly(ethylene terephthalate) hydrolase OS=Herbidospora galbida OX=2575442 GN=FDA94_11960 PE=3 SV=1	Herbidospora galbida	284	665	49.8	68.4	4.6e-83
+145	TR	A0A919MNL2	Lipase OS=Actinoplanes nipponensis OX=135950 GN=Ani05nite_21070 PE=3 SV=1	Actinoplanes nipponensis	296	666	50.4	67.6	4.7e-83
+146	TR	A0ABQ4CUC0	Lipase OS=Asanoa siamensis OX=926357 GN=Asi02nite_43950 PE=3 SV=1	Asanoa siamensis	287	665	49.6	67.3	5e-83
+147	TR	A0AAJ6HQL0	Alpha/beta hydrolase OS=Micromonospora profundi OX=1420889 GN=Q3V37_24080 PE=3 SV=1	Micromonospora profundi	299	666	49.5	66.9	5.2e-83
+148	TR	A0AA91Z6X4	Alpha/beta hydrolase OS=Halopseudomonas pelagia OX=553151 GN=EAO82_11120 PE=4 SV=1	Halopseudomonas pelagia	310	667	46.0	63.6	5.2e-83
+149	TR	A0ABX2EZ08	Dienelactone hydrolase OS=Kibdelosporangium persicum OX=2698649 GN=GC106_14920 PE=3 SV=1	Kibdelosporangium persicum	292	665	48.6	64.0	5.9e-83
+150	TR	A0A7W7HH46	Lipase OS=Actinoplanes lobatus OX=113568 GN=Alo02nite_81810 PE=3 SV=1	Actinoplanes lobatus	293	665	49.6	66.5	6.1e-83
+151	TR	A0ABS3UR25	Dienelactone hydrolase family protein OS=Actinoplanes flavus OX=2820290 GN=J5X75_27300 PE=3 SV=1	Actinoplanes flavus	293	665	49.1	65.8	6.1e-83
+152	TR	A0A7W7GYA4	Dienelactone hydrolase OS=Actinoplanes octamycinicus OX=135948 GN=BJY16_003916 PE=3 SV=1	Actinoplanes octamycinicus	283	664	48.6	64.6	6.3e-83
+153	TR	A0A4S8PGQ4	Alpha/beta hydrolase OS=Glycomyces paridis OX=2126555 GN=E9998_10130 PE=3 SV=1	Glycomyces paridis	295	665	49.1	65.7	6.5e-83
+154	TR	A0ABS3UMN5	Alpha/beta hydrolase OS=Actinoplanes flavus OX=2820290 GN=J5X75_15425 PE=3 SV=1	Actinoplanes flavus	317	667	50.7	67.9	6.5e-83
+155	TR	A0A841AX07	Putative dienelactone hydrolase OS=Amycolatopsis umgeniensis OX=336628 GN=HDA45_001137 PE=3 SV=1	Amycolatopsis umgeniensis	285	664	49.8	66.2	6.7e-83
+156	TR	A0A1C5HJW0	Cutinase OS=Micromonospora echinaurantiaca OX=47857 GN=GA0070609_1756 PE=3 SV=1	Micromonospora echinaurantiaca	297	665	50.7	65.0	6.9e-83
+157	TR	A0A2P4EZR0	Alpha/beta hydrolase OS=Halopseudomonas oceani OX=1708783 GN=C1949_00355 PE=4 SV=1	Halopseudomonas oceani	319	667	52.1	68.9	6.9e-83
+158	TR	A0ABQ3B3J5	Lipase OS=Marinobacter zhanjiangensis OX=578215 GN=GCM10007071_22730 PE=4 SV=1	Marinobacter zhanjiangensis	308	666	52.2	70.6	6.9e-83
+159	TR	A0AAE4C8M3	Dienelactone hydrolase OS=Catenuloplanes atrovinosus OX=137266 GN=J2S41_002459 PE=3 SV=1	Catenuloplanes atrovinosus	290	664	48.3	65.0	7.8e-83
+160	TR	A0ABY9ZSD6	Alpha/beta hydrolase OS=Micromonospora halotolerans OX=709879 GN=RMN56_23595 PE=3 SV=1	Micromonospora halotolerans	312	666	50.7	65.5	7.9e-83
+161	TR	A0ABW0DHN9	Alpha/beta hydrolase OS=Streptomyces fimbriatus OX=68197 GN=ACFPN6_29570 PE=3 SV=1	Streptomyces fimbriatus	314	666	49.6	64.5	8.4e-83
+162	TR	A0A0A6WZR8	Lipase OS=Actinoplanes utahensis OX=1869 GN=MB27_35470 PE=3 SV=1	Actinoplanes utahensis	283	663	50.4	68.7	8.9e-83
+163	TR	A0A1A9BAL7	Cutinase OS=Micromonospora sediminicola OX=946078 GN=GA0070622_3215 PE=3 SV=1	Micromonospora sediminicola	295	664	50.5	66.7	9.2e-83
+164	TR	A0AAW4JG63	Cutinase OS=Micromonospora tulbaghiae OX=479978 GN=GA0070562_2390 PE=3 SV=1	Micromonospora tulbaghiae	295	664	50.5	67.4	9.2e-83
+165	TR	A0A154MWV9	Alpha/beta hydrolase OS=Amycolatopsis regifaucium OX=546365 GN=ATP06_0200015 PE=3 SV=1	Amycolatopsis regifaucium	285	663	49.8	65.8	9.5e-83
+166	TR	A0ABQ6UL21	Alpha/beta hydrolase OS=Micromonospora aurantiaca (nom. illeg.) OX=47850 GN=F6X54_07595 PE=3 SV=1	Micromonospora aurantiaca (nom. illeg.)	296	664	50.9	66.3	9.5e-83
+167	TR	A0ABU1PX61	Dienelactone hydrolase OS=Saccharothrix longispora OX=33920 GN=J2S66_003599 PE=3 SV=1	Saccharothrix longispora	287	663	50.9	67.0	1e-82
+168	TR	A0A7V7GWJ4	Alpha/beta hydrolase OS=Halopseudomonas laoshanensis OX=2268758 GN=DT594_04050 PE=4 SV=1	Halopseudomonas laoshanensis	310	665	46.0	63.2	1e-82
+169	TR	A0A3N2H5C7	Cutinase OS=Amycolatopsis thermoflava OX=84480 GN=EDD35_6069 PE=3 SV=1	Amycolatopsis thermoflava	289	663	49.1	65.6	1.1e-82
+170	TR	A0A1W6L7G8	Lipase OS=Rhizobacter gummiphilus OX=946333 GN=A4W93_09730 PE=4 SV=1	Rhizobacter gummiphilus	289	663	49.8	66.3	1.1e-82
+171	TR	A0A9P2TBN9	Poly(ethylene terephthalate) hydrolase OS=Thermobifida fusca TM51 OX=1169414 GN=TM51_04798 PE=3 SV=1	Thermobifida fusca TM51	301	664	52.2	66.7	1.1e-82
+172	SP	Q47RJ6	Cutinase OS=Thermobifida fusca (strain YX) OX=269800 GN=TfH PE=1 SV=1	Thermobifida fusca (strain YX)	301	664	52.2	66.7	1.1e-82
+173	SP	Q6A0I4	Cutinase cut2 OS=Thermobifida fusca OX=2021 GN=cut2 PE=1 SV=1	Thermobifida fusca	301	664	52.2	66.7	1.1e-82
+174	TR	A0A941BFP5	Dienelactone hydrolase family protein OS=Streptomyces liliiviolaceus OX=2823109 GN=J8N05_27390 PE=3 SV=1	Streptomyces liliiviolaceus	314	665	48.9	66.7	1.2e-82
+175	TR	A0A1H2H9H3	Cutinase OS=Halopseudomonas salegens OX=1434072 GN=SAMN05216210_2873 PE=4 SV=1	Halopseudomonas salegens	315	665	50.0	68.5	1.2e-82
+176	TR	A0ABQ3ZY02	Lipase OS=Winogradskya humida OX=113566 GN=Ahu01nite_064050 PE=3 SV=1	Winogradskya humida	294	663	45.9	64.3	1.3e-82
+177	TR	A0A1Q9LLU8	Alpha/beta hydrolase OS=Actinokineospora bangkokensis OX=1193682 GN=BJP25_18625 PE=3 SV=1	Actinokineospora bangkokensis	307	664	49.6	68.3	1.3e-82
+178	TR	A0ABQ1P1D7	Lipase OS=Halopseudomonas salina OX=1323744 GN=GCM10007418_05920 PE=4 SV=1	Halopseudomonas salina	308	664	49.4	66.7	1.4e-82
+179	TR	A0ABV8J4B4	Alpha/beta hydrolase family protein OS=Actinoplanes subglobosus OX=1547892 GN=ACFO0C_41105 PE=3 SV=1	Actinoplanes subglobosus	288	662	50.9	68.8	1.5e-82
+180	TR	A0A2P8IJ72	Cutinase OS=Saccharothrix carnea OX=1280637 GN=B0I31_101716 PE=3 SV=1	Saccharothrix carnea	299	663	47.9	63.3	1.5e-82
+181	TR	A0ABQ3JGZ0	Lipase OS=Amycolatopsis deserti OX=185696 GN=GCM10017786_69210 PE=3 SV=1	Amycolatopsis deserti	289	662	49.1	65.3	1.5e-82
+182	TR	A0A1C6VX72	Alpha/beta hydrolase OS=Micromonospora peucetia OX=47871 GN=OIE14_25325 PE=3 SV=1	Micromonospora peucetia	300	663	51.3	65.3	1.5e-82
+183	TR	A0A0U3LPW8	PET hydrolase/cutinase-like domain-containing protein OS=Roseateles depolymerans OX=76731 GN=RD2015_2549 PE=4 SV=1	Roseateles depolymerans	290	662	54.1	69.9	1.6e-82
+184	TR	A0A919IMW5	Lipase OS=Actinoplanes cyaneus OX=52696 GN=Acy02nite_61490 PE=3 SV=1	Actinoplanes cyaneus	283	661	47.0	64.1	1.8e-82
+185	TR	A0A2V4AKA1	Lipase OS=Prauserella muralis OX=588067 GN=BAY60_33430 PE=3 SV=1	Prauserella muralis	296	662	50.7	64.9	1.9e-82
+186	TR	A0A1H9JU42	Cutinase OS=Lentzea xinjiangensis OX=402600 GN=SAMN05216188_106148 PE=3 SV=1	Lentzea xinjiangensis	307	663	50.7	66.5	1.9e-82
+187	TR	A0ABZ0CZV9	Alpha/beta hydrolase OS=Rhizobacter gummiphilus OX=946333 GN=RXV79_10845 PE=4 SV=1	Rhizobacter gummiphilus	299	662	49.7	65.8	2.1e-82
+188	TR	A0A1C5G7B8	Cutinase OS=Micromonospora echinofusca OX=47858 GN=GA0070610_2059 PE=3 SV=1	Micromonospora echinofusca	299	662	50.9	64.8	2.1e-82
+189	TR	A0A1C6VZB4	Cutinase OS=Micromonospora citrea OX=47855 GN=GA0070606_5757 PE=3 SV=1	Micromonospora citrea	310	663	50.2	64.8	2.1e-82
+190	TR	A0A561WKJ0	Cutinase OS=Actinoplanes teichomyceticus OX=1867 GN=FHX34_102931 PE=3 SV=1	Actinoplanes teichomyceticus	289	661	47.1	65.0	2.2e-82
+191	TR	A0A7W8BQX9	Dienelactone hydrolase OS=Streptomyces griseoloalbus OX=67303 GN=FHS32_002763 PE=3 SV=1	Streptomyces griseoloalbus	300	662	48.2	64.5	2.2e-82
+192	TR	A0ABR6GPQ9	Triacylglycerol lipase OS=Roseateles terrae OX=431060 GN=FHS28_000533 PE=4 SV=1	Roseateles terrae	290	661	53.0	68.1	2.2e-82
+193	TR	A0A345I0C2	Alpha/beta hydrolase OS=Streptomyces paludis OX=2282738 GN=DVK44_06150 PE=3 SV=1	Streptomyces paludis	290	661	48.8	64.7	2.2e-82
+194	TR	A0A5S4H3R9	Poly(ethylene terephthalate) hydrolase OS=Actinomadura geliboluensis OX=882440 GN=ETD96_13600 PE=3 SV=1	Actinomadura geliboluensis	335	665	49.3	63.5	2.3e-82
+195	TR	A0A2P8Q2I3	Alpha/beta hydrolase OS=Streptomyces dioscori OX=2109333 GN=C6Y14_26535 PE=3 SV=1	Streptomyces dioscori	316	663	50.4	66.2	2.5e-82
+196	TR	A0ABS1VWS9	Alpha/beta hydrolase OS=Paractinoplanes lichenicola OX=2802976 GN=JKJ07_31915 PE=3 SV=1	Paractinoplanes lichenicola	277	659	50.9	67.5	2.9e-82
+197	TR	A0A563EGW9	Alpha/beta hydrolase OS=Lentzea tibetensis OX=2591470 GN=FKR81_38730 PE=3 SV=1	Lentzea tibetensis	288	660	49.5	66.3	3e-82
+198	TR	A0A1C4XIF9	Cutinase OS=Micromonospora coriariae OX=285665 GN=GA0070607_5296 PE=3 SV=1	Micromonospora coriariae	289	660	50.3	66.7	3.1e-82
+199	TR	A0A561T884	Cutinase OS=Streptomyces capillispiralis OX=68182 GN=FHX78_11246 PE=3 SV=1	Streptomyces capillispiralis	300	661	49.6	64.2	3.1e-82
+200	TR	A0A7W7G099	Putative dienelactone hydrolase OS=Paractinoplanes abujensis OX=882441 GN=BKA14_001073 PE=3 SV=1	Paractinoplanes abujensis	290	660	50.5	67.1	3.2e-82
+201	TR	A0A0A0B7G5	Lipase OS=Cellulomonas cellasea DSM 20118 OX=1408250 GN=Q760_11320 PE=3 SV=1	Cellulomonas cellasea DSM 20118	323	663	50.6	67.2	3.2e-82
+202	TR	A0ABT9QDD4	Poly(ethylene terephthalate) hydrolase OS=Streptosporangium lutulentum OX=1461250 GN=J2853_003611 PE=3 SV=1	Streptosporangium lutulentum	324	663	49.3	65.6	3.3e-82
+203	TR	A0A7W5AEB1	Putative dienelactone hydrolase OS=Actinoplanes campanulatus OX=113559 GN=FHR83_002404 PE=3 SV=1	Actinoplanes campanulatus	294	660	49.7	67.9	3.6e-82
+204	TR	A0ABS1US37	Alpha/beta hydrolase OS=Micromonospora fiedleri OX=1157498 GN=JMF97_23730 PE=3 SV=1	Micromonospora fiedleri	295	660	51.1	67.3	3.7e-82
+205	TR	A0A1G7DPT6	Serine aminopeptidase, S33 OS=Glycomyces harbinensis OX=58114 GN=SAMN05216270_12723 PE=3 SV=1	Glycomyces harbinensis	295	660	49.1	67.1	3.7e-82
+206	TR	A0A2T0SQH4	Cutinase OS=Umezawaea tangerina OX=84725 GN=CLV43_11387 PE=3 SV=1	Umezawaea tangerina	285	659	50.2	65.2	3.8e-82
+207	TR	A0A7W7MQM9	Putative dienelactone hydrolase OS=Actinoplanes digitatis OX=1868 GN=BJ971_003130 PE=3 SV=1	Actinoplanes digitatis	296	660	49.1	65.6	3.8e-82
+208	TR	A0A927QZR6	Pimeloyl-ACP methyl ester carboxylesterase OS=Plantactinospora soyae OX=1544732 GN=H4W31_005000 PE=3 SV=1	Plantactinospora soyae	286	659	50.4	65.9	3.9e-82
+209	TR	A0ABU2PFZ3	Alpha/beta hydrolase OS=Streptomyces dubilierae OX=3075533 GN=RM641_26960 PE=3 SV=1	Streptomyces dubilierae	286	659	49.6	63.8	3.9e-82
+210	TR	A0A1D3DYQ6	Lipase OS=Streptomyces thermolilacinus SPC6 OX=1306406 GN=J116_026310 PE=3 SV=1	Streptomyces thermolilacinus SPC6	299	660	49.5	62.6	4.2e-82
+211	TR	A0ABU0P2V6	Dienelactone hydrolase OS=Streptomyces rishiriensis OX=68264 GN=QF030_007235 PE=3 SV=1	Streptomyces rishiriensis	310	661	50.4	62.8	4.2e-82
+212	TR	A0ABW3QPG2	Alpha/beta hydrolase family protein OS=Saccharothrix hoggarensis OX=913853 GN=ACFQ3T_05860 PE=3 SV=1	Saccharothrix hoggarensis	289	659	46.9	63.6	4.3e-82
+213	TR	A0A081XXP9	Lipase OS=Streptomyces toyocaensis OX=55952 GN=BU52_04670 PE=3 SV=1	Streptomyces toyocaensis	300	660	48.6	64.5	4.3e-82
+214	TR	A0ABT0YAD5	Alpha/beta hydrolase OS=Paractinoplanes hotanensis OX=2906497 GN=LXN57_36125 PE=3 SV=1	Paractinoplanes hotanensis	291	659	48.8	65.8	4.6e-82
+215	TR	A0ABU4TNF4	Dienelactone hydrolase family protein OS=Lentzea kristufekii OX=3095430 GN=SK571_10230 PE=3 SV=1	Lentzea kristufekii	271	657	50.7	66.7	4.9e-82
+216	TR	A0ABV3KX17	Dienelactone hydrolase family protein OS=Streptomyces griseosporeus OX=1910 GN=AB0470_30385 PE=3 SV=1	Streptomyces griseosporeus	305	660	49.5	64.1	5.1e-82
+217	TR	A0A2U9PDK4	Alpha/beta hydrolase OS=Streptomyces actuosus OX=1885 GN=DMT42_35270 PE=3 SV=1	Streptomyces actuosus	305	660	49.5	64.1	5.1e-82
+218	TR	A0ABR6MIV0	Dienelactone hydrolase OS=Micromonospora echinospora OX=1877 GN=FHU28_004385 PE=3 SV=1	Micromonospora echinospora	296	659	50.5	67.0	5.4e-82
+219	TR	A0ABW7ZIQ8	Alpha/beta hydrolase family protein OS=Micromonospora maritima OX=986711 GN=ACIBP4_10525 PE=3 SV=1	Micromonospora maritima	296	659	50.2	66.3	5.4e-82
+220	TR	A0A2W2FFS0	Alpha/beta hydrolase OS=Micromonospora craterilacus OX=1655439 GN=C1I95_00800 PE=3 SV=1	Micromonospora craterilacus	276	657	51.6	67.4	5.7e-82
+221	TR	A0A562WHD6	Cutinase OS=Micromonospora sagamiensis OX=47875 GN=JD81_03103 PE=3 SV=1	Micromonospora sagamiensis	298	659	50.2	64.9	5.8e-82
+222	TR	A0ABN3P141	Lipase OS=Streptomyces levis OX=285566 GN=GCM10010423_55360 PE=3 SV=1	Streptomyces levis	309	660	49.0	62.9	5.8e-82
+223	TR	A0ABV9XXY5	Alpha/beta hydrolase OS=Saccharothrix xinjiangensis OX=204798 GN=ACFPFM_14815 PE=3 SV=1	Saccharothrix xinjiangensis	288	658	47.8	62.5	5.9e-82
+224	TR	A0ABZ0D030	Dienelactone hydrolase family protein OS=Rhizobacter gummiphilus OX=946333 GN=RXV79_10850 PE=4 SV=1	Rhizobacter gummiphilus	299	659	51.9	69.6	6e-82
+225	TR	A0A918BIT7	Lipase OS=Streptomyces pilosus OX=28893 GN=GCM10010280_14320 PE=3 SV=1	Streptomyces pilosus	300	659	48.8	64.2	6.2e-82
+226	TR	A0ABW0DM96	Alpha/beta hydrolase OS=Streptomyces atrovirens OX=285556 GN=ACFPWV_08465 PE=3 SV=1	Streptomyces atrovirens	300	659	50.0	64.9	6.2e-82
+227	TR	A0ABU2WQA4	Alpha/beta hydrolase OS=Micromonospora reichwaldensis OX=3075516 GN=RM555_03665 PE=3 SV=1	Micromonospora reichwaldensis	279	657	50.4	66.1	6.3e-82
+228	TR	A0ABP6THQ6	Lipase OS=Streptomyces prasinosporus OX=68256 GN=GCM10019016_018810 PE=3 SV=1	Streptomyces prasinosporus	314	660	49.3	63.8	6.8e-82
+229	TR	A0AAC9HS08	Alpha/beta hydrolase family protein OS=Actinoalloteichus hymeniacidonis OX=340345 GN=TL08_17420 PE=3 SV=1	Actinoalloteichus hymeniacidonis	304	659	50.0	65.2	7e-82
+230	TR	A0A7W7HPT4	Lipase OS=Actinoplanes lobatus OX=113568 GN=Alo02nite_33830 PE=3 SV=1	Actinoplanes lobatus	294	658	50.0	66.6	7.2e-82
+231	TR	K4QY74	Triacylglycerol lipase OS=Streptomyces davaonensis (strain DSM 101723 / JCM 4913 / KCC S-0913 / 768) OX=1214101 GN=BN159_0925 PE=3 SV=1	Streptomyces davaonensis (strain DSM 101723 / JCM 4913 / KCC S-0913 / 768)	305	659	49.6	64.2	7.2e-82
+232	TR	A0ABT2J6I8	Alpha/beta hydrolase OS=Actinophytocola gossypii OX=2812003 GN=JT362_07150 PE=3 SV=1	Actinophytocola gossypii	287	657	48.1	64.8	8.2e-82
+233	TR	A0ABN6CR95	Lipase OS=Actinoplanes ianthinogenes OX=122358 GN=Aiant_73690 PE=3 SV=1	Actinoplanes ianthinogenes	289	657	50.7	68.1	8.7e-82
+234	TR	A0ACD5A989	Dienelactone hydrolase family protein OS=Streptomyces citrinus OX=3118173 GN=V2W30_10520 PE=3 SV=1	Streptomyces citrinus	291	657	48.6	63.3	9.3e-82
+235	TR	A0A4Y3KUC7	PET hydrolase/cutinase-like domain-containing protein OS=Cellulomonas cellasea OX=43670 GN=CCE01nite_15720 PE=3 SV=1	Cellulomonas cellasea	360	663	50.6	67.2	9.9e-82
+236	TR	A0A919SET7	Lipase OS=Winogradskya consettensis OX=113560 GN=Aco04nite_20100 PE=3 SV=1	Winogradskya consettensis	294	657	45.6	63.9	1e-81
+237	TR	A0A239NYM8	Poly(ethylene terephthalate) hydrolase OS=Actinomadura meyerae OX=240840 GN=SAMN05443665_105429 PE=3 SV=1	Actinomadura meyerae	339	661	48.6	64.1	1e-81
+238	TR	A0ABQ4HQB0	Lipase OS=Micromonospora andamanensis OX=1287068 GN=Van01_10410 PE=3 SV=1	Micromonospora andamanensis	295	657	49.8	65.9	1.1e-81
+239	TR	A0ACD5BEH6	Alpha/beta hydrolase OS=Amycolatopsis coloradensis OX=76021 GN=LCL61_19835 PE=3 SV=1	Amycolatopsis coloradensis	285	656	47.7	65.4	1.1e-81
+240	TR	A0A317D141	Alpha/beta hydrolase OS=Micromonospora acroterricola OX=2202421 GN=DKT68_16525 PE=3 SV=1	Micromonospora acroterricola	297	657	50.5	64.8	1.1e-81
+241	TR	A0A2T0LZJ2	Cutinase OS=Prauserella shujinwangii OX=1453103 GN=B0I33_103575 PE=3 SV=1	Prauserella shujinwangii	297	657	49.3	62.9	1.1e-81
+242	TR	A0ABZ1JTY8	Alpha/beta hydrolase OS=Streptomyces tauricus OX=68274 GN=OG288_07200 PE=3 SV=1	Streptomyces tauricus	277	655	50.2	65.7	1.2e-81
+243	TR	A0ABW0EM33	Alpha/beta hydrolase family protein OS=Actinokineospora guangxiensis OX=1490288 GN=ACFPM7_12800 PE=3 SV=1	Actinokineospora guangxiensis	289	656	48.8	65.1	1.2e-81
+244	TR	A0ABV3JAD0	Alpha/beta hydrolase OS=Streptomyces werraensis OX=68284 GN=AB0K95_05760 PE=3 SV=1	Streptomyces werraensis	300	657	50.0	62.8	1.2e-81
+245	TR	A0ABX9RG03	Alpha/beta hydrolase OS=Micromonospora musae OX=1894970 GN=D7147_07465 PE=3 SV=1	Micromonospora musae	280	655	50.5	65.9	1.3e-81
+246	TR	A0ABP9ZSU6	Lipase OS=Halopseudomonas sabulinigri OX=472181 GN=NBRC116187_29020 PE=4 SV=1	Halopseudomonas sabulinigri	302	657	47.4	64.5	1.3e-81
+247	TR	H5X101	Dienelactone hydrolase-like enzyme OS=Saccharomonospora marina XMU15 OX=882083 GN=SacmaDRAFT_3790 PE=3 SV=1	Saccharomonospora marina XMU15	303	657	48.6	65.2	1.4e-81
+248	TR	A0A919N1C3	Lipase OS=Paractinoplanes rishiriensis OX=1050105 GN=Ari01nite_40120 PE=3 SV=1	Paractinoplanes rishiriensis	293	656	49.1	63.6	1.4e-81
+249	TR	A0A327Z049	Putative dienelactone hydrolase OS=Actinoplanes lutulentus OX=1287878 GN=B0I29_12355 PE=3 SV=1	Actinoplanes lutulentus	293	656	50.7	69.4	1.4e-81
+250	TR	A0ABV8M7E3	Alpha/beta hydrolase OS=Micromonospora mangrovi OX=1182597 GN=ACFO0M_11465 PE=3 SV=1	Micromonospora mangrovi	304	657	48.6	65.1	1.4e-81
